@@ -1,0 +1,10 @@
+name: ara6049
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Safety & Lighting Guide — Guide to useful city and emergency phone numbers (ARA 6049, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6049:
+    main: src/main.cr
